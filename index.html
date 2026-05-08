@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+  <script src="./js/script.js" defer></script>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="main-container">
+      <div class="header">
+        <img src="./assets/images/logo.svg" alt="" >
+        <div class="color-theme">
+          <img src="./assets/images/icon-moon.svg" alt="" class="dark-mode-icon">
+          <img src="./assets/images/icon-sun.svg" alt="" class="default-mode-icon hidden">
+        </div>
+      </div>
+
+      <div class="extension flow-content">
+        <h1>Extensions List</h1>
+        <div class="active-states">
+          <button class="btn-filter all">All</button>
+          <button class="btn-filter active">Active</button>
+          <button class="btn-filter inactive">Inactive</button>
+        </div>
+      </div>
+
+      <div class="extensions-container">
+        <div class="row1">
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-devlens.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>DevLens</h2>
+                <p>Quickly inspect page layouts and visualize element boundaries.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-style-spy.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>StyleSpy</h2>
+                <p>Instantly analyze and copy CSS from any webpage element.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="text-left"></div>
+                <div class="text-right"></div>
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-speed-boost.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>SpeedBoost</h2>
+                <p>Optimizes browser resource usage to accelerate page loading.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container off-default">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row2">
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-json-wizard.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>JSONWizard</h2>
+                <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-tab-master-pro.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>TabMaster Pro</h2>
+                <p> Organizes browser tabs into groups and sessions.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-viewport-buddy.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>ViewportBuddy</h2>
+                <p> Simulates various screen resolutions directly within the browser.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container off-default">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row3">
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-markup-notes.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>Markup Notes</h2>
+                <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="text-left"></div>
+                <div class="text-right"></div>
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-grid-guides.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>GridGuides</h2>
+                <p>Overlay customizable grids and alignment guides on any webpage.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container off-default">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-palette-picker.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>Palette Picker</h2>
+                <p>Instantly extracts color palettes from any webpage.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="text-left"></div>
+                <div class="text-right"></div>
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row4">
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-link-checker.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>LinkChecker</h2>
+                <p> Scans and highlights broken links on any page.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-dom-snapshot.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>DOM Snapshot</h2>
+                <p>Capture and export DOM structures quickly.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container off-default">
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="extension-card">
+            <div class="extension-intro">
+              <div class="extension-img"><img src="./assets/images/logo-console-plus.svg" alt=""></div>
+              <div class="extension-content">
+                <h2>ConsolePlus</h2>
+                <p> Enhanced developer console with advanced filtering and logging.</p>
+              </div>
+            </div>
+
+            <div class="remove-section">
+              <button class="btn-remove">Remove</button>
+              <div class="toggle-container">
+                <div class="text-left"></div>
+                <div class="text-right"></div>
+                <div class="circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href= https://www.frontendmentor.io/profile/oyesina-paul>Paul Oyesina</a>.
+  </footer>
+</body>
+</html>
