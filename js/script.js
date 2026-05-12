@@ -104,26 +104,61 @@ inactiveState.addEventListener("click", e => {
 })
 
 
-
-
-
-
-/*
 const buttons = document.querySelectorAll(".btn-filter")
-const extensionCards = document.querySelectorAll(".extension-card")
+const card = document.querySelectorAll(".extension-card")
 
 buttons.forEach(button => {
     button.addEventListener("click", () => {
         const filter = button.dataset.filter;
-        extensionCards.forEach(extensionCard => {
-            if (filter === "all") {
-                extensionCard.style.display = "block";
-            } else if (extensionCard.classList.contains(filter)) {
-                extensionCard.style.display = "block";
+        card.forEach(card => {
+            const status = card.dataset.status; 
+            if(filter === "all") {
+                card.style.display = "block";
+            } else if (filter === status) {
+                card.style.display = 'block'
             } else {
                 card.style.display = "none"
             }
         })
     })
 })
-*/
+
+toggles.forEach(toggle => {
+    toggle.addEventListener("click", () => {
+        const card = toggle.closest(".extension-card");
+        if(card.dataset.status === "active") {
+            card.dataset.status = "inactive";
+            toggle.classList.add("off-default")
+        } else {
+            card.dataset.status = "active"
+            toggle.classList.remove("off-default")
+        }
+    })
+})
+
+const popUp = document.querySelector(".pop-up")
+const cancelBtn = document.querySelector(".cancel-btn")
+const deleteBtn = document.querySelector(".delete-btn")
+const modal = document.querySelector(".modal-overlay")
+
+let cardToDelete = null
+
+const removeButtons = document.querySelectorAll(".btn-remove")
+removeButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        cardToDelete = button.closest(".extension-card")
+        modal.classList.remove("hidden")
+    })
+})
+
+cancelBtn.addEventListener("click", () => {
+    modal.classList.add("hidden")
+})
+
+deleteBtn.addEventListener("click", () => {
+    if(cardToDelete) {
+        cardToDelete.remove();
+        modal.classList.add("hidden")
+    }
+})
+

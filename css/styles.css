@@ -174,10 +174,6 @@ body {
   cursor: pointer;
 }
 
-.btn-filter:hover {
-  background-color: var(--clr-neutral-400);
-}
-
 .btn-filter.all {
   background-color: var(--clr-primary-300);
   color: var(--clr-neutral-300);
@@ -320,12 +316,12 @@ body {
   background-color: #fff;
   border-radius: 50%;
   position: absolute;
-  left: 0.1rem;
+  right: 0.1rem;
   z-index: 2;
 }
 
 .toggle-container.off-default .circle {
-  left: 1rem;
+  right: 1rem;
 }
 
 .off {
@@ -333,10 +329,79 @@ body {
 }
 
 .off .circle {
-  left: 1rem;
+  right: 1rem;
 }
 
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(6px);
 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.pop-up {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none;
+}
+
+.pop-up-content {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.pop-up-content p {
+  color: var(--clr-secondary-300);
+  margin-bottom: 1rem;
+}
+
+.delete-icon {
+  display: flex;
+  color: var(--clr-primary-300);
+  gap: 0.5rem;
+}
+
+.delete-icon svg {
+  max-width: 5%;
+  fill: var(--clr-primary-300);
+}
+
+.delete-icon h4 {
+  font-weight: var(--fw-regular);
+}
+
+.delete-btn {
+  background-color: var(--clr-primary-300);
+  border: none;
+  color: var(--clr-neutral-200);
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.6rem;
+  margin-right: 1rem;
+}
+
+.cancel-btn {
+  background-color: #fff;
+  color: var(--clr-secondary-300);
+  padding: 0.3rem 0.6rem;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.cancel-btn:hover {
+  border: 1px solid var(--clr-primary-300);
+}
 
 
  
