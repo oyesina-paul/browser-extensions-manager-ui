@@ -107,19 +107,25 @@ inactiveState.addEventListener("click", e => {
 const buttons = document.querySelectorAll(".btn-filter")
 const card = document.querySelectorAll(".extension-card")
 
+let currentFilter = "all"
+
+function filterCards(){
+    card.forEach(card => {
+        const status = card.dataset.status;
+        if(currentFilter === "all") {
+            card.style.display = "block"
+        } else if (currentFilter === status) {
+            card.style.display = "block"
+        } else {
+            card.style.display = "none"
+        }
+    })
+}
+
 buttons.forEach(button => {
     button.addEventListener("click", () => {
-        const filter = button.dataset.filter;
-        card.forEach(card => {
-            const status = card.dataset.status; 
-            if(filter === "all") {
-                card.style.display = "block";
-            } else if (filter === status) {
-                card.style.display = 'block'
-            } else {
-                card.style.display = "none"
-            }
-        })
+        currentFilter = button.dataset.filter;
+        filterCards()
     })
 })
 
@@ -133,6 +139,7 @@ toggles.forEach(toggle => {
             card.dataset.status = "active"
             toggle.classList.remove("off-default")
         }
+        filterCards()
     })
 })
 
